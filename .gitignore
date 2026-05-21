@@ -1,0 +1,3 @@
+__pycache__/
+.ipynb_checkpoints/
+outputs/merged_trade_sentiment.csv

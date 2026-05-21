@@ -1,0 +1,16 @@
+metric,value
+Trader rows,211224
+Trader columns,18
+Sentiment rows,2644
+Sentiment columns,4
+Trader duplicate rows,0
+Sentiment duplicate rows,0
+Trader missing cells,0
+Sentiment missing cells,0
+Unique accounts,32
+Unique coins,246
+Trader date min,2023-05-01 01:06:00
+Trader date max,2025-05-01 12:13:00
+Sentiment date min,2018-02-01
+Sentiment date max,2025-05-02
+Trades without matched sentiment,6
