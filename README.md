@@ -1,7 +1,5 @@
 # Trader Performance vs Market Sentiment
 
-Round-0 Data Science / Analytics Internship assignment.
-
 ## Objective
 
 Analyze how Bitcoin market sentiment, measured by the Fear/Greed Index, relates to Hyperliquid trader behavior and performance.
